@@ -1,5 +1,5 @@
 Title: DIY Surface Micromachining
-Description: Trying to create gecko-inpsired tape and achieving 50 um precision from an old 3D printer.
+Description: Trying to create gecko-inpsired tape and achieving 50 um precision from an old 3D printer
 Image: micromachining.JPEG
 Tags: Project
 Date: January 2025

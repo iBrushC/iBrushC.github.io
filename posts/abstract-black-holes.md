@@ -1,5 +1,5 @@
 Title: Creating an Abstract Black Hole Renderer
-Description: Rendering (somewhat) physically accurate donut-shaped black holes.
+Description: Rendering (somewhat) physically accurate donut-shaped black holes
 Image: black_hole.png
 Tags: Project
 Date: May 2023

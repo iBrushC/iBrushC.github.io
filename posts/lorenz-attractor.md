@@ -1,5 +1,5 @@
 Title: Simulating a 3D Lorenz Attractor
-Description: Writing a 3D renderer and PDE solver from scratch in C.
+Description: Writing a 3D renderer and PDE solver from scratch in C
 Image: lorenz.png
 Tags: Project
 Date: August 2022

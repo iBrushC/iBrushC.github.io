@@ -1,5 +1,5 @@
 Title: Three Weeks in San Francisco
-Description: Discovering what the hype is about and finding new ideas.
+Description: Discovering what the hype is about and finding new ideas
 Image: ef-sf.JPEG
 Tags: Experience
 Date: August 2026

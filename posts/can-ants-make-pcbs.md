@@ -1,5 +1,5 @@
 Title: Can You Route a Circuit Board With 2000 Ants?
-Description: Yes, but not very well. An introduction to continuous ant colony optimizers and their challenges.
+Description: Yes, but not very well. An introduction to continuous ant colony optimizers and their challenges
 Image: antpcb.png
 Tags: Project
 Date: September 2026

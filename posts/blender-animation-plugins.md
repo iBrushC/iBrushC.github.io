@@ -1,5 +1,5 @@
 Title: Selling 45,000 Blender Addons
-Description: Making one of the top blender addons of all time.
+Description: Making one of the top blender addons of all time
 Image: animextras.jpg
 Tags: Venture
 Date: January 2023

@@ -1,5 +1,5 @@
 Title: Novel Edge-AI Wearable
-Description: Developing a new class of edge AI for an assitive wearable.
+Description: Developing a new class of edge AI for an assitive wearable
 Image: assistive_wearable.JPEG
 Tags: Project
 Date: December 2024

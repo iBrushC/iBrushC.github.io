@@ -21,5 +21,8 @@ detecting-ai-writing
 winning-hackathons
 whats-the-sf-hype
 compact-postmortem
+shadowing-neurosurgeries
 people-as-molecules
 can-ants-make-pcbs
+organic-robotics-lab-continued
+running-cornell-hacker-house

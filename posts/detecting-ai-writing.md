@@ -1,5 +1,5 @@
 Title: Detecting AI is Hard, Detecting Humans is Easy
-Description: Even well-informed flagship models can't mimic an author's style.
+Description: Even well-informed flagship models can't mimic an author's style
 Image: ai_detection.png
 Tags: Project
 Date: July 2026

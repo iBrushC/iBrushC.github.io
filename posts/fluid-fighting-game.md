@@ -1,5 +1,5 @@
 Title: A Realtime Fluid-sim Fighting Game 
-Description: Letting players fight each other with fully simulated realistic fire.
+Description: Letting players fight each other with fully simulated realistic fire
 Image: fluid_game.png
 Tags: Project
 Date: August 2025
@@ -27,4 +27,4 @@ Player and environment interaction with the fluid was a fun hack as well, where 
 
 <br><br>
 
-I also spent a surprising amount of time refining the game feel, not because I felt I needed it for the grade but because it turned out to be genuinely fun and I wanted to make it even better. On the last day of class, everyone brought in their projects and we spent ~30 minutes playing mine alone, which even the professors found fun. 
+I also spent a surprising amount of time refining the game feel, not because I felt I needed it for the grade but because it turned out to be genuinely fun and I wanted to make it even better. On the last day of class, everyone brought in their projects and we spent ~30 minutes playing mine alone, which even the professors found fun.
